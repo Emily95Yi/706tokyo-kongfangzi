@@ -27,7 +27,7 @@ window.events = [
   {
     id: "e05", date: "2026-12-24", time: "13:00–16:00", venue: "east",
     title: "咖啡交流会之手冲 Workshop",
-    host: "饭酱", fee: "1,500 日元", capacity: "6 人", qr: null,
+    host: "饭酱", fee: "1,500 日元", capacity: "6 人", qr: 15,
     description: "从咖啡产区、品种和处理方式聊起，品鉴咖啡豆，了解冲煮原理，并使用 V60 等器具亲手冲一杯。详情海报标注至 16:00，总览标注至 15:30，结束时间请向主办方确认。"
   },
   {
@@ -51,37 +51,37 @@ window.events = [
   {
     id: "e09", date: "2026-12-26", time: "13:00–17:00", venue: "east",
     title: "年末梳理：投射图卡 Deeptalk × 自由书写",
-    host: "Yi_一期一会inTokyo", fee: "2,000 日元", capacity: "7 人", qr: null,
+    host: "Yi_一期一会inTokyo", fee: "2,000 日元", capacity: "7 人", qr: 16,
     description: "借助图卡联想与自由书写，回顾四季里珍惜、犹豫和改变过的事。在倾听与分享之间，为新的一年留下一份愿望清单。"
   },
   {
     id: "e10", date: "2026-12-26", time: "14:00–17:00", venue: "west",
     title: "戏剧沙龙第三期：言之有戏，从开口说话，到开口成戏",
-    host: "逐麦剧社", fee: "500 日元", capacity: "10 人", qr: null,
+    host: "逐麦剧社", fee: "500 日元", capacity: "10 人", qr: 17,
     description: "同一句台词可以有多少种说法？跟随趣味讲解、互动游戏和表演体验，试着用声音、吐字、节奏和情绪塑造人物。无需表演基础。"
   },
   {
     id: "e11", date: "2026-12-27", time: "14:00–18:00", venue: "east",
     title: "2026 年末读书颁奖大会",
-    host: "扣子", fee: "500 日元", capacity: "12 人", qr: null,
+    host: "扣子", fee: "500 日元", capacity: "12 人", qr: 18,
     description: "选一本今年读过的书，为它自定奖项，聊聊为什么把奖颁给它。再带来一本明年想读的书，一起交换 2027 年的阅读清单。"
   },
   {
     id: "e12", date: "2026-12-27", time: "18:30–21:30", venue: "east",
     title: "手针体验 Workshop ＋ 纹身基础理论",
-    host: "牧野", fee: "9,900 日元", capacity: "", qr: null,
+    host: "牧野", fee: "9,900 日元", capacity: "", qr: 19,
     description: "认识手针纹身（Hand Poke）的工作方式与基础理论。通过细致的手针体验，感受图案在节奏和控制之下一点一点成形。"
   },
   {
     id: "e13", date: "2026-12-28", time: "18:00–21:00", venue: "west",
     title: "烤鸭与驴打滚派对",
-    host: "张朝瀚", fee: "1,500 日元", capacity: "7 人", qr: null,
+    host: "张朝瀚", fee: "1,500 日元", capacity: "7 人", qr: 20,
     description: "围在一起制作并享用烤鸭、驴打滚和蛋糕，也欢迎带上自己想吃的食物与大家分享。"
   },
   {
     id: "e14", date: "2026-12-28", time: "19:00–21:00", venue: "east",
     title: "《生于广岛》纪录片放映 ＋ 导演线下交流",
-    host: "夏", fee: "500 日元", capacity: "", qr: null,
+    host: "夏", fee: "500 日元", capacity: "", qr: 21,
     description: "出生于广岛、成长于中国的导演回到出生地，以「盆太郎」居酒屋为中心，记录中日之间延续三十余年的民间情谊。影片为 2020 年日本纪录片，片长 60 分钟，中文、日语，映后与导演见面。"
   },
   {
@@ -117,7 +117,7 @@ window.events = [
   {
     id: "e20", date: "2026-12-31", time: "19:00–21:00", venue: "east",
     title: "讨论会：新的一年关于找工作的 100 件小事",
-    host: "丁丁", fee: "500 日元", capacity: "", qr: null,
+    host: "丁丁", fee: "500 日元", capacity: "", qr: 22,
     description: "年末最后一晚，一起聊求职中的追问、困惑、期待与失望。在东京的冬夜，交换关于工作与下一步生活的想法。"
   },
   {
@@ -129,7 +129,7 @@ window.events = [
   {
     id: "e22", date: "2027-01-02", time: "15:00–深夜", venue: "west",
     title: "饺子流水席",
-    host: "min", fee: "1,000 日元", capacity: "", qr: null,
+    host: "min", fee: "1,000 日元", capacity: "", qr: 23,
     description: "一场简单的饺子聚会。大家一起动手包饺子，围桌吃饺子，在新年第二天边忙边聊。"
   },
   {
@@ -147,7 +147,7 @@ window.events = [
   {
     id: "e25", date: "2027-01-03", time: "19:00–21:00", venue: "east",
     title: "分享会：当 AI 开始写小说",
-    host: "ZH", fee: "500 日元", capacity: "", qr: null,
+    host: "ZH", fee: "500 日元", capacity: "", qr: 24,
     description: "当 AI 角色各自拥有性格、目标和记忆，会写出怎样的故事？从创作实践聊到角色生成、情节因果、叙事细节，以及 AI 参与写作时作者怎么看待作品。"
   },
   {
