@@ -3,7 +3,7 @@ window.events = [
   {
     id: "e01", date: "2026-12-20", time: "14:00–16:00", venue: "art",
     title: "地方 × 艺术祭：从越后妻有大地艺术祭思考地方的可能性",
-    host: "原瑾", fee: "未注明", capacity: "", qr: null,
+    host: "原蜜", fee: "未注明", capacity: "", qr: null,
     description: "空房子开场特别分享。以越后妻有大地艺术祭为起点，一起思考艺术祭和地方之间的关系。本场在 ART FRONT GALLERY 举行。"
   },
   {
@@ -75,7 +75,7 @@ window.events = [
   {
     id: "e13", date: "2026-12-28", time: "18:00–21:00", venue: "west",
     title: "烤鸭与驴打滚派对",
-    host: "张朝潮", fee: "1,500 日元", capacity: "7 人", qr: null,
+    host: "张朝瀚", fee: "1,500 日元", capacity: "7 人", qr: null,
     description: "围在一起制作并享用烤鸭、驴打滚和蛋糕，也欢迎带上自己想吃的食物与大家分享。"
   },
   {
@@ -86,14 +86,14 @@ window.events = [
   },
   {
     id: "e15", date: "2026-12-29", time: "15:00–17:00", venue: "west",
-    title: "喜剧体验：椰椰！即兴游戏练习场",
+    title: "喜剧体验：梆梆！即兴游戏练习场",
     host: "眠羊", fee: "免费", capacity: "10 人", qr: 6,
     description: "面向零基础和业余爱好者的即兴喜剧练习。通过 Yes And、藏头诗、飞鸽传书等游戏接住彼此的点子，一起体验共同创作的快乐。"
   },
   {
     id: "e16", date: "2026-12-29", time: "18:30–21:00", venue: "east",
     title: "新年占卜：2027 丁未年前瞻、时代与个人的可能",
-    host: "郭曦榕", fee: "1,500 日元", capacity: "", qr: 7,
+    host: "郭彧榕", fee: "1,500 日元", capacity: "", qr: 7,
     description: "从八字流年与占星出发，围绕 2027 年的年度趋势、时代变化和个人处境展开讨论，聊聊新一年可能遇见的机会与挑战。"
   },
   {
@@ -135,7 +135,7 @@ window.events = [
   {
     id: "e23", date: "2027-01-02", time: "16:30–19:00", venue: "east",
     title: "创作者占星方法论：三岛由纪夫与创造者的内在结构",
-    host: "郭曦榕", fee: "2,500 日元", capacity: "", qr: 12,
+    host: "郭彧榕", fee: "2,500 日元", capacity: "", qr: 12,
     description: "从三岛由纪夫谈起，探讨创作者的认知、审美、欲望和动力如何影响作品。借创作与神话原型分析，思考自己的创作方向与实践。"
   },
   {
